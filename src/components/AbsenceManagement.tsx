@@ -164,7 +164,7 @@ export default function AbsenceManagement({
                               {candidate.name}
                             </p>
                             <p className="mt-1 text-xs text-slate-500">
-                              Osaaminen: {candidate.skills.join(", ")}
+                              Vapaa kyseisen työvuoron aikana
                             </p>
                           </div>
 

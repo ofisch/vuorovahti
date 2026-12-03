@@ -41,7 +41,6 @@ export const shifts: Shift[] = [
     address: "Esimerkkikatu 10",
     startTime: "08:00",
     endTime: "12:00",
-    requiredSkills: ["Toimistosiivous"],
     status: "assigned",
   },
   {
@@ -51,7 +50,7 @@ export const shifts: Shift[] = [
     address: "Mallikatu 5",
     startTime: "08:00",
     endTime: "14:00",
-    requiredSkills: ["Perussiivous"],
+
     status: "assigned",
   },
   {
@@ -61,7 +60,7 @@ export const shifts: Shift[] = [
     address: "Keskuskatu 20",
     startTime: "09:00",
     endTime: "15:00",
-    requiredSkills: ["Lattianhoito"],
+
     status: "assigned",
   },
   {
@@ -71,7 +70,7 @@ export const shifts: Shift[] = [
     address: "Toimistotie 3",
     startTime: "12:00",
     endTime: "16:00",
-    requiredSkills: ["Toimistosiivous"],
+
     status: "assigned",
   },
   {
@@ -81,7 +80,7 @@ export const shifts: Shift[] = [
     address: "Kauppakuja 8",
     startTime: "08:00",
     endTime: "12:00",
-    requiredSkills: ["Ikkunanpesu"],
+
     status: "assigned",
   },
 ];

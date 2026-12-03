@@ -21,7 +21,6 @@ export interface Shift {
   address: string;
   startTime: string;
   endTime: string;
-  requiredSkills: string[];
   status: ShiftStatus;
 }
 

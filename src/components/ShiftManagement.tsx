@@ -164,7 +164,7 @@ export default function ShiftManagement({
                 <th className="px-5 py-4 font-semibold">Työntekijä</th>
                 <th className="px-5 py-4 font-semibold">Siivouskohde</th>
                 <th className="px-5 py-4 font-semibold">Työaika</th>
-                <th className="px-5 py-4 font-semibold">Osaaminen</th>
+
                 <th className="px-5 py-4 font-semibold">Tila</th>
 
                 <th className="px-4 py-3 text-left">Toiminnot</th>
@@ -199,19 +199,6 @@ export default function ShiftManagement({
                       <div className="flex items-center gap-2 text-sm text-slate-600">
                         <Clock className="h-4 w-4 text-slate-400" />
                         {shift.startTime} – {shift.endTime}
-                      </div>
-                    </td>
-
-                    <td className="min-w-48 px-5 py-4">
-                      <div className="flex flex-wrap gap-1">
-                        {shift.requiredSkills.map((skill) => (
-                          <span
-                            key={skill}
-                            className="rounded-md bg-slate-100 px-2 py-1 text-xs text-slate-600"
-                          >
-                            {skill}
-                          </span>
-                        ))}
                       </div>
                     </td>
 

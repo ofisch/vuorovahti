@@ -21,7 +21,7 @@ export default function AddShiftModal({
   const [address, setAddress] = useState("");
   const [startTime, setStartTime] = useState("08:00");
   const [endTime, setEndTime] = useState("12:00");
-  const [requiredSkill, setRequiredSkill] = useState("Toimistosiivous");
+
   const [error, setError] = useState("");
 
   const handleSubmit = (event: React.FormEvent<HTMLFormElement>) => {
@@ -38,15 +38,6 @@ export default function AddShiftModal({
     }
 
     if (employeeId) {
-      const selectedEmployee = employees.find(
-        (employee) => employee.id === Number(employeeId),
-      );
-
-      if (!selectedEmployee?.skills.includes(requiredSkill)) {
-        setError("Valitulla työntekijällä ei ole vaadittavaa osaamista.");
-        return;
-      }
-
       const hasConflict = existingShifts.some((shift) => {
         if (shift.employeeId !== Number(employeeId)) return false;
         if (shift.status !== "assigned") return false;
@@ -67,7 +58,6 @@ export default function AddShiftModal({
       address: address.trim(),
       startTime,
       endTime,
-      requiredSkills: [requiredSkill],
       status: employeeId ? "assigned" : "open",
     };
 
@@ -177,23 +167,6 @@ export default function AddShiftModal({
                 className="w-full rounded-xl border border-slate-200 px-3 py-3 text-sm outline-none focus:border-blue-500"
               />
             </div>
-          </div>
-
-          <div>
-            <label className="mb-2 block text-sm font-medium text-slate-700">
-              Vaadittava osaaminen
-            </label>
-
-            <select
-              value={requiredSkill}
-              onChange={(event) => setRequiredSkill(event.target.value)}
-              className="w-full rounded-xl border border-slate-200 px-4 py-3 text-sm outline-none focus:border-blue-500"
-            >
-              <option>Toimistosiivous</option>
-              <option>Perussiivous</option>
-              <option>Ikkunanpesu</option>
-              <option>Lattianhoito</option>
-            </select>
           </div>
 
           {error && (
